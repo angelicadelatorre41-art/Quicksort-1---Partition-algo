@@ -1,1 +1,1 @@
-# Quicksort-1---Partition-algo
+# Quicksort-1---Partition-algo This program partitions the array into three lists numbers less than, equal to, and greater than the pivot (first element). It then combines these lists to produce the result of one quick sort partition step without full recursion.
